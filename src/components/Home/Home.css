@@ -1,0 +1,59 @@
+
+
+/* .home-container{
+    
+    display: flex;
+    height: 100vh;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.link{
+    display: flex !important;
+    font-size: x-large !important; 
+    font-weight: bold !important;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+} */
+
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(135deg, #f9fafb, #f1f3f6);
+  gap: 1.5rem;
+  text-align: center;
+}
+
+/* Buttons */
+.link {
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.8rem 2.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  color: #fff !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 193, 7, 0.3);
+}
+
+/* Button hover effects */
+.link:hover {
+  background-color: #ffb300 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 193, 7, 0.4);
+}
+
+/* Make it responsive */
+@media (max-width: 600px) {
+  .link {
+    width: 70%;
+    font-size: 1rem;
+  }
+}
