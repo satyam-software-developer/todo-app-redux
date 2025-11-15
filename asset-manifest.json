@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/todo-app-redux/static/css/main.a6c983d4.css",
+    "main.js": "/todo-app-redux/static/js/main.dd096ff1.js",
+    "static/js/787.2843ca88.chunk.js": "/todo-app-redux/static/js/787.2843ca88.chunk.js",
+    "index.html": "/todo-app-redux/index.html",
+    "main.a6c983d4.css.map": "/todo-app-redux/static/css/main.a6c983d4.css.map",
+    "main.dd096ff1.js.map": "/todo-app-redux/static/js/main.dd096ff1.js.map",
+    "787.2843ca88.chunk.js.map": "/todo-app-redux/static/js/787.2843ca88.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a6c983d4.css",
+    "static/js/main.dd096ff1.js"
+  ]
+}
